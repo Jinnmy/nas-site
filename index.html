@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAS 2.0 | Next Gen Personal Cloud</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="blob-cont">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+    </div>
+    <canvas id="bg-canvas"></canvas>
+
+    <nav>
+        <div class="logo">NAS 2.0</div>
+        <a href="https://github.com/Jinnmy/my-app/releases/tag/v2.0" class="btn-nav">Download Beta</a>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="pill">v2.0 Now Available</span>
+            <h1>Your Data.<br><span class="gradient-text">Uncompromised.</span></h1>
+            <p class="subtitle">The ultimate self-hosted cloud solution. Powerful hardware monitoring, military-grade
+                secure vault, and intelligent file management.</p>
+            <div class="cta-group">
+                <a href="https://github.com/Jinnmy/my-app/releases/download/v2.0/NAS-1.0.0.Setup.exe"
+                    class="btn-primary">
+                    Download for Windows
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </a>
+                <a href="#features" class="btn-secondary">Explore Features</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="app-window">
+                <div class="window-header">
+                    <div class="dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+                <!-- Abstract Representation of the Dashboard -->
+                <div class="window-body">
+                    <div class="sidebar"></div>
+                    <div class="main-view">
+                        <div class="file-grid">
+                            <div class="fake-folder"></div>
+                            <div class="fake-folder"></div>
+                            <div class="fake-folder"></div>
+                            <div class="fake-folder"></div>
+                            <div class="fake-folder"></div>
+                            <div class="fake-folder"></div>
+                            <div class="fake-file"></div>
+                            <div class="fake-file"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Engineered for <span class="white">Performance</span></h2>
+            <p>Everything you need to manage your digital life.</p>
+        </div>
+
+        <div class="carousel-container">
+            <div class="carousel-track">
+                <div class="card glass">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3>Hardware Monitor</h3>
+                    <p>Real-time insights into your system's health. Track CPU, RAM, and storage usage with beautiful
+                        visualizations.</p>
+                </div>
+
+                <div class="card glass">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Secure Vault</h3>
+                    <p>Keep your sensitive files truly private. Military-grade encryption ensures only you have access
+                        to your personal data.</p>
+                </div>
+
+                <div class="card glass">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="16" x2="12" y2="12"></line>
+                            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                        </svg>
+                    </div>
+                    <h3>Smart AI</h3>
+                    <p>Integrated AI features to help you organize and manage your files smarter, not harder.</p>
+                </div>
+                <!-- Duplicate cards for carousel feels -->
+                <div class="card glass">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </div>
+                    <h3>Dark Mode</h3>
+                    <p>Easy on the eyes, standard on all devices. A fully integrated dark theme that looks stunning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="developer">
+        <div class="dev-card glass">
+            <div class="profile-glow"></div>
+            <div class="dev-content">
+                <div class="dev-header">
+                    <div class="avatar">
+                        <span>J</span>
+                    </div>
+                    <div>
+                        <h3>Jimmy</h3>
+                        <span class="role">Full Stack Developer</span>
+                    </div>
+                </div>
+                <p>Building high-performance tools for the open web. NAS 2.0 is my latest project, designed to give you
+                    complete control over your digital life without compromising on design or speed.</p>
+                <div class="socials">
+                    <a href="https://github.com/Jinnmy" target="_blank" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                            </path>
+                        </svg>
+                        @Jinnmy
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">NAS 2.0</div>
+            <p>© 2026 Open Source Project. Built for the community.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
